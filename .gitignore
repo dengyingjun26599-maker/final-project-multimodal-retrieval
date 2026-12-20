@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+openclip.npz
+gallery*.npz
+.env
+*.pdf
+*.tex
+*.zip
+
+/demo_data/
+/data.csv
+/evidence/text.png
+/evidence/image.png
+*.ttf
+*.log
