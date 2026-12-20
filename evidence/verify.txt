@@ -1,0 +1,5 @@
+[8, 5, 7] 0.7132792472839355
+[8, 2, 10] 0.8118860721588135
+Fox top row 3
+Fox top row 3
+PASS: 40 distinct images, captions, both directions, validation, ties, negative chart, gallery switching and alignment

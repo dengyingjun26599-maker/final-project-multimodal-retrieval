@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾图 · 图文检索</title>
+<link rel="stylesheet" href="/static/style.css?v=2">
+<header><b><i></i>拾图</b><div class="switch" role="group" aria-label="选择图库">
+<button data-lib="demo" aria-pressed="true">课程图库 <em>10</em></button>
+<button data-lib="custom" aria-pressed="false">自建图库 <em>30</em></button>
+</div></header>
+<main>
+<section>
+<h1>图文检索</h1>
+<nav><button class="active">文字找图</button><button>图片找文</button></nav>
+<form>
+<input id="q" placeholder="用英文描述一张图片，例如 a panda" aria-label="英文描述" maxlength="500" required>
+<label id="pick" hidden><img hidden id="preview" alt="上传预览"><span>选择图片　JPG / PNG / WebP</span><input type="file" accept="image/jpeg,image/png,image/webp" disabled></label>
+<label class="limit">Top <input aria-label="结果数量" id="k" type="number" min="1" value="5" required></label>
+<button id="go">检索 ↗</button>
+</form>
+<div id="examples">试试看　<button>a panda</button><button>ice cream</button><button>a vintage car</button></div>
+<div role="status"></div>
+</section>
+<div class="heading"><h2>全部图文</h2><small></small></div>
+<div id="cards"></div>
+<article hidden><div class="heading"><h2>全库相似度</h2><small>横轴为图库行号　·　蓝色标出首位</small></div><img id="chart" alt="各行余弦相似度"></article>
+<footer>拾图　 /　多模态检索实验<span>NumPy　×　FastAPI</span></footer>
+</main>
+<dialog><button aria-label="关闭">×</button><img alt="原图"><p></p></dialog>
+<script src="/static/main.js?v=2"></script>
+</html>
